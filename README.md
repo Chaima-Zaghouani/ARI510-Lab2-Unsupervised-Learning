@@ -131,6 +131,7 @@ ARI510-Lab2-Unsupervised-Learning/
 ## 8. Report and Results
 
 - [Full Lab 2 Report](report/report.md)
+- [Download PDF Report](report/ARI510_Lab2_Report_Chaima_Zaghouani.pdf)
 - [Google Colab Notebook](code/)
 - [Figures](results/figures/)
 - [Results Tables](results/tables/)
