@@ -77,17 +77,17 @@ The reduced configurations selected using the development set were **PCA with 10
 
 ### 5.2 ARI 510 additional requirement: computational efficiency
 
-Training and prediction times were averaged over five runs. The measured memory refers to the **training feature matrix**, not total process memory. These timings exclude the cost of fitting and applying the feature-reduction methods and therefore measure **classifier-only efficiency**, not full pipeline runtime.
+Training and prediction times were averaged over five runs. Memory usage represents the training feature matrix rather than total process memory. The measurements exclude the computational cost of fitting and applying PCA and Random Forest feature selection.
 
-| Representation | Average training time (s) | Prediction time (ms) | Training matrix memory (MB) |
-|---|---:|---:|---:|
-| Full (561 features) | 6.3058 | 4.5805 | 25.1712 |
-| PCA (100 components) | 3.2080 | 2.4137 | 4.4868 |
-| RF selection (200 features) | 2.4046 | 3.0737 | 8.9737 |
+| Method | Features | Training Time (s) | Prediction Time (ms) | Training Matrix Memory (MB) |
+|---|---:|---:|---:|---:|
+| Full (561) | 561 | 5.8073 | 5.1301 | 25.1712 |
+| PCA (100) | 100 | 3.2209 | 3.1964 | 4.4868 |
+| RF Selection (200) | 200 | 2.6725 | 2.5654 | 8.9737 |
 
-On these measurements, PCA reduced classifier training time by about **49%** and feature-matrix memory by **82%**; Random Forest selection reduced classifier training time by about **62%** and memory by **64%**. PCA had the shortest prediction time, whereas Random Forest selection had the shortest classifier training time. End-to-end costs, model storage, inference preprocessing, and performance variability would also matter in deployment.
+The computational efficiency analysis demonstrates that dimensionality reduction can reduce the computational requirements of Logistic Regression. Compared with the full 561-feature representation, PCA with 100 components reduced training time by approximately 44.5% and training matrix memory by 82.2%. Random Forest feature selection with 200 features reduced training time by approximately 54.0% and memory by 64.3%.
 
-**Consistency check before submission:** The subsequently shared training-time figure appears to show different timings from the table above. The figure and `efficiency_results.csv` must be checked against the same final run before publishing. Do not present mismatched runs as one measurement.
+Random Forest feature selection achieved the lowest average training and prediction times, while PCA required the least training matrix memory. However, these measurements reflect classifier-only efficiency and do not include the computational cost of feature reduction. Therefore, the results should not be interpreted as a complete comparison of end-to-end pipeline efficiency.
 
 ![Logistic Regression training time comparison](../results/figures/12_training_time.png)
 
