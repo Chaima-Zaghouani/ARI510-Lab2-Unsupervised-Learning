@@ -115,14 +115,12 @@ I also observed that reducing the number of features did not always cause a larg
 
 ## 7. Generative AI use statement
 
-| Phase | Used AI? | How (mode and requests) | How I checked or corrected it |
+| Phase | Used AI? | How (mode + what I asked) | How I checked / corrected / overrode it |
 |---|---|---|---|
-| Planning and understanding | Yes | Information: Used ChatGPT to clarify requirements and organize experimental steps. | Compared the workflow with the assignment instructions. |
-| Coding and debugging | Yes | Creation and advice/feedback: Used ChatGPT to help generate code and correct errors. | Executed code in Colab and checked dimensions, figures, and outputs. |
-| Analysis and interpretation | Yes | Information and advice/feedback: Used ChatGPT to help interpret clustering, classification, and efficiency results. | Compared explanations against observed plots and numerical results. |
-| Report writing and editing | Yes | Creation and advice/feedback: Used ChatGPT to draft and revise explanations and correct grammar. | Reviewed statements against experimental outputs and assignment requirements. |
-
-*Review this statement and ensure it accurately reflects your personal use and verification before submission.*
+| Planning & understanding | No | — | — |
+| Coding and debugging | Yes | Advice/feedback: Used ChatGPT to correct errors in the code. | Ran the corrected code in Google Colab to verify that it worked. |
+| Analysis & interpretation | No | — | — |
+| Report writing, formatting, editing | Yes | Advice/feedback: Used ChatGPT to correct grammar mistakes in the report. | Reviewed the corrections to make sure the meaning remained the same. |
 
 ## 8. Reproducibility and project files
 
