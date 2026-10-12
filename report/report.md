@@ -23,7 +23,7 @@ The training set contains LAYING (1,125), STANDING (1,099), SITTING (1,029), WAL
 
 PCA reveals that many of the original features are correlated. **26 components** retain approximately **80%** of variance, **63** retain **90%**, **101** retain **95%**, and **178** retain **99%**. A visually chosen elbow at approximately **20 components** retains **77.36%** of variance, reducing dimensionality by **96.43%**. This elbow is an exploratory choice, not necessarily the optimal number for classification.
 
-![Cumulative explained variance](../results/figures/02_pca_cumulative_variance.png)
+![PCA explained variance ratio by component](../results/figures/02_pca_cumulative_variance.png)
 
 ![PCA elbow](../results/figures/03_pca_elbow.png)
 
