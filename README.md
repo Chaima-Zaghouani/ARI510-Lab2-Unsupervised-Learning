@@ -109,7 +109,7 @@ ARI510-Lab2-Unsupervised-Learning/
 │   └── Lab2_Chaima_Zaghouani.ipynb
 ├── report/
 │   ├── report.md
-│   └── ARI510_Lab2_Report_Chaima_Zaghouani.pdf
+│   └── ARI510_Lab2_Report_Chaima_Zaghouani.docx.pdf
 └── results/
     ├── figures/
     │   └── 13 PNG visualizations
@@ -132,7 +132,7 @@ ARI510-Lab2-Unsupervised-Learning/
 ## 8. Report and Results
 
 - [Full Lab 2 Report](report/report.md)
-- [Download PDF Report](report/ARI510_Lab2_Report_Chaima_Zaghouani.pdf)
+- [Download PDF Report](report/ARI510_Lab2_Report_Chaima_Zaghouani.docx.pdf)
 - [Google Colab Notebook](code/Lab2_Chaima_Zaghouani.ipynb)
 - [Figures](results/figures/)
 - [Results Tables](results/tables/)
