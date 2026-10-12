@@ -108,7 +108,8 @@ ARI510-Lab2-Unsupervised-Learning/
 ├── code/
 │   └── Lab2_Chaima_Zaghouani.ipynb
 ├── report/
-│   └── report.md
+│   ├── report.md
+│   └── ARI510_Lab2_Report_Chaima_Zaghouani.pdf
 └── results/
     ├── figures/
     │   └── 13 PNG visualizations
